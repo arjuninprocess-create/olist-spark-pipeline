@@ -1,5 +1,5 @@
 # olist-spark-pipeline
-olist is an online shop which keeps track of thinks like:
+olist is an online shop which keeps track of things like:
 
 * orders
 * payment
